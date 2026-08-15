@@ -1,0 +1,24 @@
+# Godot
+.import/
+.godot/
+
+# Export templates
+export_presets.cfg
+
+# Mono (if ever used)
+.mono/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Android
+*.keystore
+*.jks
